@@ -1,0 +1,30 @@
+{
+  "name": "india-exam-upload-specs",
+  "version": "1.0.0",
+  "description": "Zero-dependency 2026 Indian competitive exam (UPSC, SSC, IBPS, NTA) photo, signature & PDF size/dimension dataset and Node.js CLI validator.",
+  "type": "module",
+  "main": "./validate.mjs",
+  "bin": {
+    "india-exam-validate": "./validate.mjs"
+  },
+  "scripts": {
+    "test": "node --test test.mjs"
+  },
+  "keywords": [
+    "india",
+    "upsc",
+    "ssc",
+    "ibps",
+    "neet",
+    "jee",
+    "exam-photo-validator",
+    "pdf-validator",
+    "cli"
+  ],
+  "homepage": "https://www.tools360.in/blog/upsc-ssc-photo-signature-size-guide-2026",
+  "author": "Neeraj Gupta <neerajgupta2304@gmail.com> (https://www.tools360.in)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

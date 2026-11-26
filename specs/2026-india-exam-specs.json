@@ -1,0 +1,204 @@
+{
+  "version": "2026.1",
+  "updatedAt": "2026-11-26",
+  "referenceGuide": "https://www.tools360.in/blog/upsc-ssc-photo-signature-size-guide-2026",
+  "presets": [
+    {
+      "id": "upsc-photo",
+      "portal": "UPSC (OTR / CSE / NDA / CDS)",
+      "docType": "Passport Photograph",
+      "kind": "image",
+      "acceptFormats": [
+        "image/jpeg"
+      ],
+      "formatLabel": "JPG / JPEG only",
+      "minWidth": 350,
+      "maxWidth": 1000,
+      "minHeight": 350,
+      "maxHeight": 1000,
+      "minKB": 20,
+      "maxKB": 300,
+      "dimensionLabel": "350×350 px to 1000×1000 px (3:4 or 1:1 per OTR notice)",
+      "browserToolUrl": "https://www.tools360.in/tools/resize-image",
+      "toolLabel": "Resize in Exam Photo Resizer"
+    },
+    {
+      "id": "upsc-signature",
+      "portal": "UPSC (OTR / CSE / NDA / CDS)",
+      "docType": "Scanned Signature",
+      "kind": "image",
+      "acceptFormats": [
+        "image/jpeg"
+      ],
+      "formatLabel": "JPG / JPEG only",
+      "minWidth": 350,
+      "maxWidth": 1000,
+      "minHeight": 350,
+      "maxHeight": 1000,
+      "minKB": 20,
+      "maxKB": 300,
+      "dimensionLabel": "350×350 px to 1000×1000 px on white paper",
+      "browserToolUrl": "https://www.tools360.in/tools/resize-image",
+      "toolLabel": "Resize Signature cleanly"
+    },
+    {
+      "id": "upsc-pdf",
+      "portal": "UPSC (OTR / DAF Supporting PDF)",
+      "docType": "Certificate / Document PDF",
+      "kind": "pdf",
+      "acceptFormats": [
+        "application/pdf"
+      ],
+      "formatLabel": "PDF only",
+      "minKB": 20,
+      "maxKB": 300,
+      "dimensionLabel": "A4 readable (150–200 DPI recommended)",
+      "browserToolUrl": "https://www.tools360.in/tools/compress-pdf",
+      "toolLabel": "Compress PDF Under 300 KB"
+    },
+    {
+      "id": "ssc-photo",
+      "portal": "SSC (CGL / CHSL / GD / MTS)",
+      "docType": "Passport Photograph",
+      "kind": "image",
+      "acceptFormats": [
+        "image/jpeg"
+      ],
+      "formatLabel": "JPG / JPEG only",
+      "minWidth": 200,
+      "maxWidth": 600,
+      "minHeight": 240,
+      "maxHeight": 800,
+      "minKB": 20,
+      "maxKB": 50,
+      "dimensionLabel": "3.5 cm × 4.5 cm (~413×531 px at 300 DPI)",
+      "browserToolUrl": "https://www.tools360.in/tools/resize-image",
+      "toolLabel": "Resize to SSC 20–50 KB"
+    },
+    {
+      "id": "ssc-signature",
+      "portal": "SSC (CGL / CHSL / GD / MTS)",
+      "docType": "Scanned Signature",
+      "kind": "image",
+      "acceptFormats": [
+        "image/jpeg"
+      ],
+      "formatLabel": "JPG / JPEG only",
+      "minWidth": 200,
+      "maxWidth": 700,
+      "minHeight": 100,
+      "maxHeight": 350,
+      "minKB": 10,
+      "maxKB": 20,
+      "dimensionLabel": "4.0 cm × 2.0 cm (~472×236 px horizontal)",
+      "browserToolUrl": "https://www.tools360.in/tools/compress-image",
+      "toolLabel": "Compress Signature to 10–20 KB"
+    },
+    {
+      "id": "ssc-pdf",
+      "portal": "SSC / State Recruitment Portals",
+      "docType": "Supporting Certificate PDF",
+      "kind": "pdf",
+      "acceptFormats": [
+        "application/pdf"
+      ],
+      "formatLabel": "PDF only",
+      "minKB": 15,
+      "maxKB": 200,
+      "dimensionLabel": "A4 portrait (clear stamps & roll number)",
+      "browserToolUrl": "https://www.tools360.in/tools/compress-pdf",
+      "toolLabel": "Compress PDF Under 200 KB"
+    },
+    {
+      "id": "ibps-photo",
+      "portal": "IBPS (PO / Clerk / RRB / SBI)",
+      "docType": "Passport Photograph",
+      "kind": "image",
+      "acceptFormats": [
+        "image/jpeg"
+      ],
+      "formatLabel": "JPG / JPEG only",
+      "minWidth": 200,
+      "maxWidth": 230,
+      "minHeight": 230,
+      "maxHeight": 260,
+      "minKB": 20,
+      "maxKB": 50,
+      "dimensionLabel": "200×230 px preferred (4.5 cm × 3.5 cm)",
+      "browserToolUrl": "https://www.tools360.in/tools/resize-image",
+      "toolLabel": "Set Exact 200×230 px"
+    },
+    {
+      "id": "ibps-signature",
+      "portal": "IBPS (PO / Clerk / RRB / SBI)",
+      "docType": "Scanned Signature",
+      "kind": "image",
+      "acceptFormats": [
+        "image/jpeg"
+      ],
+      "formatLabel": "JPG / JPEG only",
+      "minWidth": 140,
+      "maxWidth": 220,
+      "minHeight": 60,
+      "maxHeight": 110,
+      "minKB": 10,
+      "maxKB": 20,
+      "dimensionLabel": "140×60 px preferred (black ink on white)",
+      "browserToolUrl": "https://www.tools360.in/tools/resize-image",
+      "toolLabel": "Resize IBPS Signature"
+    },
+    {
+      "id": "nta-passport",
+      "portal": "NTA (JEE Main / NEET UG / CUET)",
+      "docType": "Passport Size Photo",
+      "kind": "image",
+      "acceptFormats": [
+        "image/jpeg"
+      ],
+      "formatLabel": "JPG / JPEG only",
+      "minWidth": 350,
+      "maxWidth": 1200,
+      "minHeight": 450,
+      "maxHeight": 1500,
+      "minKB": 10,
+      "maxKB": 200,
+      "dimensionLabel": "Passport 3.5×4.5 cm (White background, 80% face)",
+      "browserToolUrl": "https://www.tools360.in/tools/passport-photo-sheet",
+      "toolLabel": "Prepare NTA Passport Copy"
+    },
+    {
+      "id": "nta-signature",
+      "portal": "NTA (JEE Main / NEET UG / CUET)",
+      "docType": "Scanned Signature",
+      "kind": "image",
+      "acceptFormats": [
+        "image/jpeg"
+      ],
+      "formatLabel": "JPG / JPEG only",
+      "minWidth": 200,
+      "maxWidth": 1000,
+      "minHeight": 80,
+      "maxHeight": 400,
+      "minKB": 4,
+      "maxKB": 30,
+      "dimensionLabel": "Horizontal running handwriting on white paper",
+      "browserToolUrl": "https://www.tools360.in/tools/compress-image",
+      "toolLabel": "Compress Signature (4–30 KB)"
+    },
+    {
+      "id": "nta-pdf",
+      "portal": "NTA / NSP / DigiLocker Portals",
+      "docType": "Category / Certificate PDF",
+      "kind": "pdf",
+      "acceptFormats": [
+        "application/pdf"
+      ],
+      "formatLabel": "PDF only",
+      "minKB": 50,
+      "maxKB": 300,
+      "dimensionLabel": "50 KB – 300 KB clean scan",
+      "browserToolUrl": "https://www.tools360.in/tools/compress-pdf",
+      "toolLabel": "Compress PDF (50–300 KB)"
+    }
+  ]
+}
