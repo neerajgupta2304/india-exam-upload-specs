@@ -2,6 +2,8 @@
 
 Zero-dependency **Node.js CLI** and **machine-readable JSON dataset** of 2026 Indian competitive exam portal rules for **UPSC (OTR / CSE / NDA / CDS)**, **SSC (CGL / CHSL / GD / MTS)**, **IBPS (PO / Clerk / RRB / SBI)**, and **NTA (JEE Main / NEET UG / CUET)**.
 
+Interactive browser checker: **[Tools360 2026 Indian Exam Photo, Signature & PDF Validator](https://www.tools360.in/exam-specs)** (zero uploads).
+
 Verify photograph dimensions (`Width x Height` in pixels directly from JPEG `SOF` headers), PDF `%PDF-` headers, and exact KB size ranges offline before uploading to recruitment portals.
 
 ---
